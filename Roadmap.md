@@ -7,7 +7,7 @@ Make mt-downloader works in browser
 
 Doing this by
 
- 1. spliting file systeam from original and browser
+ 1. split file systeam from original and browser
 - [x] interfaces split
 
  2. implement the interfaces in `src/lib/IndexedDb.js`
