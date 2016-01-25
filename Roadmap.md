@@ -1,7 +1,4 @@
 
-Roadmap
-=======
-
 Make mt-downloader works in browser
 -----------------------------------
 
