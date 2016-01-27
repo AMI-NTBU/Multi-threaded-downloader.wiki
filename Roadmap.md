@@ -14,7 +14,7 @@ Doing this by
 - [x] requestBody
 - [x] requestHead
 - [x] fsOpen
-- [ ] fsWrite (2 Days)
+- [x] fsWrite (2 Days)
 - [ ] fsTruncate (0.5 Day)
-- [ ] fsRename (0.5 Day)
+- [x] fsRename (0.5 Day)
 - [ ] issue fix (2 Days)
