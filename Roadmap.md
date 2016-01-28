@@ -7,14 +7,28 @@ Make mt-downloader works in browser
 
 Doing this by
 
- 1. split file systeam from original and browser
+ 1. split file system from original and browser
 - [x] interfaces split
 
  2. implement the interfaces in `src/lib/IndexedDb.js`
 - [x] requestBody
 - [x] requestHead
 - [x] fsOpen
-- [x] fsWrite (2 Days)
-- [ ] fsTruncate (0.5 Day)
-- [x] fsRename (0.5 Day)
-- [ ] issue fix (2 Days)
+- [x] fsWrite
+- [ ] fsTruncate
+- [x] fsRename
+
+ 3. implement the interfaces in `src/lib/WebFS.js`
+- [x] requestBody
+- [x] requestHead
+- [x] fsOpen
+- [x] fsWrite
+- [x] fsTruncate
+- [x] fsRename
+
+ 4. test it in some environments
+- [x] chromebit
+- [ ] webos
+
+ 5. multithreading
+- [ ] multithreading
