@@ -27,8 +27,10 @@ Doing this by
 - [x] fsRename
 
  4. test it in some environments
-- [x] chromebit
-- [ ] webos
+- [x] Chrome Browser
+- [x] Firefox
+- [x] Chromebit
+- [ ] WebOS
 
  5. multithreading
 - [ ] multithreading
